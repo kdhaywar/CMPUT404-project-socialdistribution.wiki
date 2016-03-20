@@ -6,7 +6,7 @@
 Get an account from us :)
 * * Step 2: 
 curl -X POST -d "username=admin&password=abc123" http://disporia-cmput404.rhcloud.com/api/api-token-auth/
-or 
+**** or
 curl -X POST -H "Content-Type: application/json" -d '{"username":"admin","password":"abc123"}' http://disporia-cmput404.rhcloud.com/api/api-token-auth/
 * * Step 3:
  curl -H "Authorization: JWT <your_token>" http://disporia-cmput404.rhcloud.com/api/WhereEverYourHeartTakesYou
