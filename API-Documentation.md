@@ -19,6 +19,7 @@
     "email": "",
     "is_staff": false
 }`
+
 #api/users/{\#}			
 + GET: User Instance Details
 
