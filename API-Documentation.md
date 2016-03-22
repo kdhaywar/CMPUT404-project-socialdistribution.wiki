@@ -82,7 +82,41 @@
 }`
 
 #api/author/{uuid}/posts	
-+ GET: User (by uuid) Post List
++ GET: Posts by author's ID, where visible to current user
+`{
+    "count": _,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "title": "",
+            "source": "",
+            "origin": "",
+            "description": "",
+            "contentType": "text/plain",
+            "content": "",
+            "author": {
+                "id": "",
+                "host": "",
+                "displayName": "",
+                "url": "",
+                "github": ""
+            },
+            "categories": [
+                "web",
+                "tutorial"
+            ],
+            "count": 0,
+            "size": 5,
+            "next": null,
+            "comments": [],
+            "published": "",
+            "id": "",
+            "visibility": "",
+            "query": "posts"
+        }
+    ]
+}`
 
 #api/posts/			
 + GET: List of Public Posts				
