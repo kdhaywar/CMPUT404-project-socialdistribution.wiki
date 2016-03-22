@@ -1,11 +1,11 @@
 #api/users			
-+GET: List of Users, Paginated
-+POST: Add a User
++ GET: List of Users, Paginated
++ POST: Add a User
 
 #api/users/{\#}			
-+GET: User Instance Details
-+POST: Edit User Information
-+DELETE: Remove a User
++ GET: User Instance Details
++ POST: Edit User Information
++ DELETE: Remove a User
 
 #api/api-token-auth/		
 +GET: Obtaining JSON Web Tokens
