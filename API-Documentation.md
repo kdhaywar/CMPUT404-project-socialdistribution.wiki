@@ -22,10 +22,16 @@
 
 #api/users/{\#}			
 + GET: User Instance Details
-
+`{
+    "url": "",
+    "username": "",
+    "email": "",
+    "is_staff": _
+}` 
 + POST: Edit User Information
-
+``
 + DELETE: Remove a User
+``
 
 #api/api-token-auth/		
 + GET: Obtaining JSON Web Tokens
