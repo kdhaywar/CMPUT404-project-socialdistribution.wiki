@@ -119,8 +119,41 @@
 }`
 
 #api/posts/			
-+ GET: List of Public Posts				
-
++ GET: List of all Public Posts				
+`{
+    "count": _,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "title": "",
+            "source": "",
+            "origin": "",
+            "description": "",
+            "contentType": "text/plain",
+            "content": "",
+            "author": {
+                "id": "",
+                "host": "",
+                "displayName": "",
+                "url": "",
+                "github": ""
+            },
+            "categories": [
+                "web",
+                "tutorial"
+            ],
+            "count": 0,
+            "size": 5,
+            "next": null,
+            "comments": [],
+            "published": "",
+            "id": "",
+            "visibility": "",
+            "query": "posts"
+        }
+    ]
+}` 
 + POST: Publish a new Post
 
 #api/posts/{id}/			
