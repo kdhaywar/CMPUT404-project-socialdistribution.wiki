@@ -1,38 +1,37 @@
 #api/users			
-GET: List of Users, Paginated
-POST: Add a User
++GET: List of Users, Paginated
++POST: Add a User
 
 #api/users/{\#}			
-GET: User Instance Details
-POST: Edit User Information
-DELETE: Remove a User
++GET: User Instance Details
++POST: Edit User Information
++DELETE: Remove a User
 
 #api/api-token-auth/		
-GET: Obtaining JSON Web Tokens
-POST: Submit a User to Generate a new Token
++GET: Obtaining JSON Web Tokens
++POST: Submit a User to Generate a new Token
 
 #api/author/posts/		
-GET: Users' Posts List
++GET: Users' Posts List
 
 #api/author/{uuid}/posts	
-GET: User (by uuid) Post List
++GET: User (by uuid) Post List
 
 #api/posts/			
-GET: List of Public Posts
-				
-POST: Publish a new Post
++GET: List of Public Posts				
++POST: Publish a new Post
 
 #api/posts/{id}/			
-GET: View Post Details
-POST: Edit Post Details
++GET: View Post Details
++POST: Edit Post Details
 
 #api/posts/{id}/comments	
-GET: View Post's comments
-POST: Add a comment		
++GET: View Post's comments
++POST: Add a comment		
 
 #api/friends/{id}/		
-GET: Friends of a User
-POST: Edit Friends of a User
++GET: Friends of a User
++POST: Edit Friends of a User
 
 #api/author/posts/		
-GET: View Posts visible to User
++GET: View Posts visible to User
