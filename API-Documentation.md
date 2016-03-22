@@ -1,7 +1,6 @@
 #api/users			
 + GET: List of Users, Paginated
-
-      {
+`      {
           "count": 1,
           "next": null,
           "previous": null,
@@ -13,8 +12,7 @@
                   "is_staff": true
               }
           ]
-      }
-
+      }`
 + POST: Add a User
 
 #api/users/{\#}			
