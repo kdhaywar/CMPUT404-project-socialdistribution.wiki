@@ -1,5 +1,6 @@
 #api/users			
 + GET: List of Users, Paginated
+
     {
         "count": 1,
         "next": null,
@@ -13,6 +14,7 @@
             }
         ]
     }
+
 + POST: Add a User
 
 #api/users/{\#}			
