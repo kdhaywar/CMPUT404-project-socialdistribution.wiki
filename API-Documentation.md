@@ -1,20 +1,24 @@
 #api/users			
 + GET: List of Users, Paginated
 `      {
-          "count": 1,
+          "count": _,
           "next": null,
           "previous": null,
           "results": [
               {
-                  "url": "http://127.0.0.1:8000/api/users/1/",
-                  "username": "alain",
+                  "url": "____",
+                  "username": "____",
                   "email": "",
-                  "is_staff": true
+                  "is_staff": ____
               }
           ]
       }`
 + POST: Add a User
-
+`      {
+    "username": "",
+    "email": "",
+    "is_staff": false
+}`
 #api/users/{\#}			
 + GET: User Instance Details
 
