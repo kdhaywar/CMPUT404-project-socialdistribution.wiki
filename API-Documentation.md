@@ -29,17 +29,57 @@
     "is_staff": _
 }` 
 + POST: Edit User Information
-``
+`{
+    "url": "http://127.0.0.1:8000/api/users/1/",
+    "username": "alain",
+    "email": "",
+    "is_staff": true
+}` 
 + DELETE: Remove a User
-``
 
 #api/api-token-auth/		
-+ GET: Obtaining JSON Web Tokens
-
 + POST: Submit a User to Generate a new Token
+`{
+    "username": "",
+    "password": ""
+}`
 
 #api/author/posts/		
 + GET: Users' Posts List
+`{
+    "count": _,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "title": "",
+            "source": "",
+            "origin": "",
+            "description": "",
+            "contentType": "text/plain",
+            "content": "",
+            "author": {
+                "id": "",
+                "host": "",
+                "displayName": "",
+                "url": "",
+                "github": ""
+            },
+            "categories": [
+                "web",
+                "tutorial"
+            ],
+            "count": 0,
+            "size": 5,
+            "next": null,
+            "comments": [],
+            "published": "",
+            "id": "",
+            "visibility": "",
+            "query": "posts"
+        }
+    ]
+}`
 
 #api/author/{uuid}/posts	
 + GET: User (by uuid) Post List
