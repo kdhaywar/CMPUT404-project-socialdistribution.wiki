@@ -1,8 +1,10 @@
 #API SPECIFICATIONS
 This API Specification is organized as follows:
-+ Service url
-++ HTTP Request Type 
-++ Response JSON Return Values, if applicable 
++ Service URI
+- HTTP Request Type 
+- Response JSON Return Values, if applicable 
++ Service URI
+... 
 
 ##api/users
 ###GET: List of Users, Paginated
