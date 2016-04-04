@@ -1,4 +1,4 @@
-#API SPECIFICATIONS
+#API SPECIFICATION
 This API Specification is organized as follows:
 + Service URI
     + HTTP Request Type : Function Description 
