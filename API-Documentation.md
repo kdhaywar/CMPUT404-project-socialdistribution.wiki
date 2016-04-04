@@ -1,4 +1,3 @@
-````
 #api/users			
 + GET: List of Users, Paginated
 `
