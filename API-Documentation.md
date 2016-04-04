@@ -1,5 +1,9 @@
 #API SPECIFICATION
-This API Specification is organized as follows:
+---
+TODO
+Document your service address, port, hostname, prefix(if used), and the username/password for HTTP Basic Auth(if used) in your README so that HTTP clients can connect to your API.
+---
+The following API hooks are organized as follows:
 + Service URI
     + HTTP Request Type : Function Description 
     + Response JSON Return Values, if applicable 
