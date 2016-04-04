@@ -1,6 +1,6 @@
 #api/users			
 + GET: List of Users, Paginated
-`
+``
     {
         "count": _,
         "next": null,
@@ -13,22 +13,27 @@
                   "is_staff": ____
               }
           ]
-      }`
+      }
+``
 + POST: Add a User
-`      {
+``
+      {
     "username": "",
     "email": "",
     "is_staff": false
-}`
+}
+``
 
 #api/users/{\#}			
 + GET: User Instance Details
-`{
-    "url": "",
-    "username": "",
-    "email": "",
-    "is_staff": _
-}` 
+``
+    {
+        "url": "",
+        "username": "",
+        "email": "",
+        "is_staff": _
+    }
+`` 
 + POST: Edit User Information
 `{
     "url": "http://127.0.0.1:8000/api/users/1/",
