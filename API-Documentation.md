@@ -1,9 +1,9 @@
 #API SPECIFICATIONS
 This API Specification is organized as follows:
 + Service URI
-    + HTTP Request Type 
-    + Response JSON Return Values, if applicable 
-    + ...
+    1 HTTP Request Type 
+    2 Response JSON Return Values, if applicable 
+    1 ...
 + ... 
 
 ##api/users
