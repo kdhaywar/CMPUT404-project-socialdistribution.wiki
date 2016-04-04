@@ -1,6 +1,6 @@
 #api/users			
 + GET: List of Users, Paginated
-`
+`````
 	{
 		"count": _, 
 		"next": null, 
@@ -14,4 +14,4 @@
               			}
           	]
       }
-`
+`````
