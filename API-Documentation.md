@@ -414,14 +414,32 @@ _Does not return a value_
 `````
 
 ### POST: Add a comment	
-`{ "media-type": "", "content": "" }`  	
+`````
+	{ 
+		"media-type": "", 
+		"content": "" 
+	}
+`````
 
 ##api/friends/{id}/		
 ### GET: Friends of a User
-`{
-"query": "friends",
-"authors": []
-}` 
+`````
+	{
+		"query": "friends",
+		"authors": [
+			{
+				"id": <id>,
+				"host": <host>,
+				"displayName": <username>,
+				"url": <url>,
+				"github": <github acct.>
+			},
+			.
+			.
+			.
+		]
+	}
+````` 
 
 ### POST: Edit Friends of a User
 `{raw content}` 
