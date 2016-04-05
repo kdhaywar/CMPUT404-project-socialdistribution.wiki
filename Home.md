@@ -1,4 +1,5 @@
 # Welcome to the CMPUT404 (Team Squanch) Wiki
+
 **Squanch** is hosted at [http://murmuring-lowlands-80126.herokuapp.com/](http://murmuring-lowlands-80126.herokuapp.com/). Users can freely register on the site, and API access is granted on an as-needed basis.
 ---
 TODO
