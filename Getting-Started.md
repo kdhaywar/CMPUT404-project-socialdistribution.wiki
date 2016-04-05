@@ -1,4 +1,4 @@
-** External nodes
+# External nodes
 *** How to
 * * Step 1: 
 Get an account from us :)
