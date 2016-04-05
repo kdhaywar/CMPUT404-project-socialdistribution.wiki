@@ -1,9 +1,6 @@
 #API SPECIFICATION
 ---
-TODO
-+ Document your service address, port, hostname, prefix(if used), and the username/password for HTTP Basic Auth(if used) in your README so that HTTP clients can connect to your API.
-
-**Squanch** is hosted at [http://murmuring-lowlands-80126.herokuapp.com/](http://murmuring-lowlands-80126.herokuapp.com/). Users can freely register on the site, and API access is granted on an as-needed basis; **it's important you follow our API registration procedure. You can find out more [here](Getting-Started). Otherwise, you may get the following HTTP response:**
+**It's important you follow our API registration procedure. You can find out more [here](Getting-Started). Otherwise, you may get the following HTTP response:**
 `````
 HTTP 403 Forbidden
 Allow: GET, HEAD, OPTIONS
