@@ -2,7 +2,7 @@
 ---
 TODO
 + Document your service address, port, hostname, prefix(if used), and the username/password for HTTP Basic Auth(if used) in your README so that HTTP clients can connect to your API.
-### It's important you follow our API registration procedure. You can find out more 
+### It's important you follow our API registration procedure. You can find out more [here.](Getting-Started)
 `````
 HTTP 403 Forbidden
 Allow: GET, HEAD, OPTIONS
