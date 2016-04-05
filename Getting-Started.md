@@ -1,5 +1,5 @@
 # External nodes
-## How to
+## How to Connect
 ### Step 1: 
 Get an account from us :)
 ### Step 2: 
